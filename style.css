@@ -1,0 +1,26 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #2525;
+    font-family: "baloo tamma 2", cursive;
+}
+
+.m-heading {
+    font-family: "roboto slab", serif;
+}
+.text-white {
+    color: white;
+}
+
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url();
+    background-attachment: fixed;
+    background-size: cover;
+}
